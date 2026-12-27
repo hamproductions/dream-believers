@@ -22,7 +22,7 @@ export function Footer() {
       </Text>
       <Wrap gap="1" justifyContent="center" alignItems="center" w="full">
         <Text>{t('footer.source_code')}</Text>
-        <Link href="https://github.com/hamzaabamboo/dream-believers" target="_blank">
+        <Link href="https://github.com/hamproductions/dream-believers" target="_blank">
           GitHub
         </Link>
         <Version format="version" />
