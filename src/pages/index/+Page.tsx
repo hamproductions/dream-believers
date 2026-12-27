@@ -185,7 +185,7 @@ const ghostBtn = css({
 
 export default function Page() {
   const { t, i18n } = useTranslation();
-  const locale: Locale = i18n.language === 'ja' ? 'ja' : 'en';
+  const locale: Locale = i18n.language.startsWith('ja') ? 'ja' : 'en';
   const tp = useCallback(
     (k: string, v?: Record<string, string | number>) => t(`dreamBelievers.${k}`, v),
     [t]
